@@ -1,0 +1,21 @@
+{
+	"folders": [
+		{
+			"name": "ard_hello",
+			"path": "../../ard_hello"
+		},
+		{
+			"name": "261112-200833-arduino-blink",
+			"path": ".."
+		},
+		{
+			"name": "project-05-mood-cue",
+			"path": "../../project-05-mood-cue"
+		},
+		{
+			"name": "lcd_pot_display",
+			"path": "../../lcd_pot_display"
+		}
+	],
+	"settings": {}
+}
